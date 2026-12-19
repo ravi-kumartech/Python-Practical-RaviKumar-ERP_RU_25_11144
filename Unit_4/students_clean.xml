@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<students threshold="60">
+    <student id="1">
+        <name>Aarav Mehta</name>
+        <branch>CSE</branch>
+        <score>88.0</score>
+        <status>Active</status>
+    </student>
+    <student id="2">
+        <name>Diya Sharma</name>
+        <branch>CSE</branch>
+        <score>92.0</score>
+        <status>Active</status>
+    </student>
+    <student id="4">
+        <name>Meera Nair</name>
+        <branch>ECE</branch>
+        <score>71.0</score>
+        <status>Active</status>
+    </student>
+    <student id="6">
+        <name>Sneha Iyer</name>
+        <branch>ME</branch>
+        <score>67.0</score>
+        <status>Active</status>
+    </student>
+    <student id="8">
+        <name>Isha Verma</name>
+        <branch>CE</branch>
+        <score>83.0</score>
+        <status>Active</status>
+    </student>
+    <student id="10">
+        <name>Tanvi Joshi</name>
+        <branch>ECE</branch>
+        <score>77.0</score>
+        <status>Active</status>
+    </student>
+    <student id="12">
+        <name>Nisha Reddy</name>
+        <branch>CSE</branch>
+        <score>95.0</score>
+        <status>Active</status>
+    </student>
+    <summary count="12">
+        <mean>69.25</mean>
+        <min>38.0</min>
+        <max>95.0</max>
+    </summary>
+</students>

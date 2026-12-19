@@ -1,0 +1,78 @@
+{
+    "threshold": 60,
+    "summary": {
+        "count": 12,
+        "mean": 69.25,
+        "min": 38.0,
+        "max": 95.0,
+        "per_branch": {
+            "CE": {
+                "count": 2,
+                "mean": 72.5
+            },
+            "CSE": {
+                "count": 4,
+                "mean": 83.5
+            },
+            "ECE": {
+                "count": 3,
+                "mean": 67.33
+            },
+            "ME": {
+                "count": 3,
+                "mean": 50.0
+            }
+        }
+    },
+    "records": [
+        {
+            "ID": 1,
+            "Name": "Aarav Mehta",
+            "Branch": "CSE",
+            "Score": 88.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 2,
+            "Name": "Diya Sharma",
+            "Branch": "CSE",
+            "Score": 92.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 4,
+            "Name": "Meera Nair",
+            "Branch": "ECE",
+            "Score": 71.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 6,
+            "Name": "Sneha Iyer",
+            "Branch": "ME",
+            "Score": 67.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 8,
+            "Name": "Isha Verma",
+            "Branch": "CE",
+            "Score": 83.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 10,
+            "Name": "Tanvi Joshi",
+            "Branch": "ECE",
+            "Score": 77.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 12,
+            "Name": "Nisha Reddy",
+            "Branch": "CSE",
+            "Score": 95.0,
+            "Status": "Active"
+        }
+    ]
+}
